@@ -1,0 +1,56 @@
+<svg width="100%" viewBox="0 0 900 132" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Expedition Log — Academic and Industry Telemetry">
+  <defs>
+    <linearGradient id="expBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060B16"/>
+      <stop offset="50%" stop-color="#0B1428"/>
+      <stop offset="100%" stop-color="#070C18"/>
+    </linearGradient>
+    <pattern id="expGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.4"/>
+    </pattern>
+    <clipPath id="expClip">
+      <rect x="0" y="0" width="900" height="132" rx="14"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#expClip)">
+    <rect width="900" height="132" fill="url(#expBg)"/>
+    <rect width="900" height="132" fill="url(#expGrid)"/>
+
+    <!-- Top Strip -->
+    <circle cx="38" cy="26" r="3.5" fill="#F97316"/>
+    <text x="50" y="30" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10.5" font-weight="700" fill="#93C5FD" letter-spacing="1.6">05 // EXPEDITION LOG · ACADEMIC &amp; INDUSTRY TELEMETRY</text>
+    <line x1="34" y1="42" x2="866" y2="42" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Column 1: S1 UKDW -->
+    <g transform="translate(36, 62)">
+      <text x="0" y="0" font-family="'JetBrains Mono', Consolas, monospace" font-size="9.5" fill="#60A5FA" letter-spacing="1">CURRENT TRACK (S1)</text>
+      <text x="0" y="22" font-family="'Inter', -apple-system, sans-serif" font-size="14.5" font-weight="800" fill="#F8FAFC">UKDW Yogyakarta</text>
+      <text x="0" y="40" font-family="'Inter', -apple-system, sans-serif" font-size="11.5" fill="#94A3B8">B.Sc. Information Systems · 2026–Now</text>
+    </g>
+    <line x1="252" y1="54" x2="252" y2="112" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Column 2: D3 UTY Graduated -->
+    <g transform="translate(272, 62)">
+      <text x="0" y="0" font-family="'JetBrains Mono', Consolas, monospace" font-size="9.5" fill="#34D399" letter-spacing="1">GRADUATED AUG 2026 (D3)</text>
+      <text x="0" y="22" font-family="'Inter', -apple-system, sans-serif" font-size="14.5" font-weight="800" fill="#F8FAFC">UTY Yogyakarta</text>
+      <text x="0" y="40" font-family="'Inter', -apple-system, sans-serif" font-size="11.5" fill="#94A3B8">Associate Degree · Info Systems</text>
+    </g>
+    <line x1="488" y1="54" x2="488" y2="112" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Column 3: PT. Indo Techno Medic -->
+    <g transform="translate(508, 62)">
+      <text x="0" y="0" font-family="'JetBrains Mono', Consolas, monospace" font-size="9.5" fill="#FB923C" letter-spacing="1">INDUSTRY EXPERIENCE</text>
+      <text x="0" y="22" font-family="'Inter', -apple-system, sans-serif" font-size="14.5" font-weight="800" fill="#F8FAFC">PT. Indo Techno Medic</text>
+      <text x="0" y="40" font-family="'Inter', -apple-system, sans-serif" font-size="11.5" fill="#94A3B8">Fullstack Programmer · 4 Months</text>
+    </g>
+    <line x1="726" y1="54" x2="726" y2="112" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Column 4: Core Stack Count & Compass -->
+    <g transform="translate(746, 62)">
+      <text x="0" y="0" font-family="'JetBrains Mono', Consolas, monospace" font-size="9.5" fill="#FACC15" letter-spacing="1">CORE ARSENAL</text>
+      <text x="0" y="22" font-family="'Inter', -apple-system, sans-serif" font-size="14.5" font-weight="800" fill="#F8FAFC">16+ Stack Tools</text>
+      <text x="0" y="40" font-family="'Inter', -apple-system, sans-serif" font-size="11.5" fill="#94A3B8">Web · Mobile · SQL</text>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="898.5" height="130.5" rx="13.25" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+</svg>

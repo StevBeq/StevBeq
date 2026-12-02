@@ -1,0 +1,189 @@
+<svg width="100%" viewBox="0 0 900 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Project Constellation Map — Everything I build, and how it connects">
+  <defs>
+    <linearGradient id="constBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="50%" stop-color="#09101F"/>
+      <stop offset="100%" stop-color="#050912"/>
+    </linearGradient>
+    <radialGradient id="nebulaCenter" cx="50%" cy="58%" r="42%">
+      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#0F766E" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#050811" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="starChartGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.38"/>
+    </pattern>
+    <clipPath id="constClip">
+      <rect x="0" y="0" width="900" height="420" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#constClip)">
+    <rect width="900" height="420" fill="url(#constBg)"/>
+    <rect width="900" height="420" fill="url(#starChartGrid)"/>
+    <rect width="900" height="420" fill="url(#nebulaCenter)"/>
+
+    <!-- Background Twinkling Starfield -->
+    <g fill="#E2E8F0">
+      <circle cx="76" cy="138" r="1" opacity="0.4"/>
+      <circle cx="132" cy="364" r="1.2" opacity="0.45">
+        <animate attributeName="opacity" values="0.15;0.75;0.15" dur="3.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="368" cy="112" r="1" opacity="0.35"/>
+      <circle cx="536" cy="108" r="1.2" fill="#93C5FD" opacity="0.55">
+        <animate attributeName="opacity" values="0.2;0.85;0.2" dur="3.1s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="812" cy="146" r="1.1" opacity="0.4"/>
+      <circle cx="786" cy="322" r="1" opacity="0.35"/>
+      <circle cx="448" cy="392" r="1.1" opacity="0.35"/>
+      <circle cx="94" cy="212" r="1.3" fill="#FDBA74" opacity="0.5">
+        <animate attributeName="opacity" values="0.2;0.8;0.2" dur="4.2s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Header Copy -->
+    <text x="42" y="38" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10.5" font-weight="600" fill="#34D399" letter-spacing="1.8">02 // PROJECT MAP</text>
+    <text x="42" y="66" fill="#F8FAFC">
+      <tspan font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="800">Everything I build, </tspan>
+      <tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="22" fill="#60A5FA">and how it connects.</tspan>
+    </text>
+    <text x="42" y="88" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#94A3B8">Orbital arcs link repositories sharing TypeScript contracts, mobile state, or SQL schemas.</text>
+
+    <!-- Top-Right Domain Legend -->
+    <g transform="translate(592, 20)" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="9.5" fill="#CBD5E1">
+      <rect x="0" y="0" width="268" height="52" rx="10" fill="#0B1324" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="18" cy="17" r="3.5" fill="#3B82F6"/>
+      <text x="28" y="20">Web &amp; NEAR</text>
+      <circle cx="144" cy="17" r="3.5" fill="#14B8A6"/>
+      <text x="154" y="20">Flutter Mobile</text>
+      <circle cx="18" cy="36" r="3.5" fill="#F97316"/>
+      <text x="28" y="39">Enterprise SQL</text>
+      <circle cx="144" cy="36" r="3.5" fill="#FACC15"/>
+      <text x="154" y="39">Lab &amp; Tooling</text>
+    </g>
+
+    <!-- Radial Hub Spokes from Center (450, 250) -->
+    <g stroke="#334155" stroke-width="1" stroke-dasharray="3 4" opacity="0.75">
+      <line x1="450" y1="250" x2="255" y2="152"/>
+      <line x1="450" y1="250" x2="645" y2="152"/>
+      <line x1="450" y1="250" x2="725" y2="264"/>
+      <line x1="450" y1="250" x2="595" y2="356"/>
+      <line x1="450" y1="250" x2="305" y2="356"/>
+      <line x1="450" y1="250" x2="175" y2="264"/>
+    </g>
+
+    <!-- Curved Constellation Arcs (Shared Language / Stack) -->
+    <!-- Arc 1: Portfolio <-> Proof-Of-Grudge (Next.js + TypeScript + Vercel) -->
+    <path id="arcWeb" d="M 255 152 Q 450 108 645 152" fill="none" stroke="#2563EB" stroke-width="1.5" stroke-opacity="0.7"/>
+    <circle r="3" fill="#60A5FA">
+      <animateMotion dur="5.6s" repeatCount="indefinite" path="M 255 152 Q 450 108 645 152"/>
+    </circle>
+
+    <!-- Arc 2: Proof-Of-Grudge <-> near-polygraph (NEAR Protocol + TypeScript) -->
+    <path id="arcNear" d="M 645 152 Q 708 196 725 264" fill="none" stroke="#38BDF8" stroke-width="1.4" stroke-opacity="0.65"/>
+    <circle r="2.6" fill="#7DD3FC">
+      <animateMotion dur="3.8s" repeatCount="indefinite" path="M 645 152 Q 708 196 725 264"/>
+    </circle>
+
+    <!-- Arc 3: Portfolio <-> Schedule_Flow_KRS (Modern Web UI + TypeScript) -->
+    <path id="arcFront" d="M 255 152 Q 252 260 305 356" fill="none" stroke="#3B82F6" stroke-width="1.2" stroke-opacity="0.5"/>
+    <circle r="2.5" fill="#FACC15">
+      <animateMotion dur="4.9s" repeatCount="indefinite" path="M 305 356 Q 252 260 255 152"/>
+    </circle>
+
+    <!-- Arc 4: Indo Techno Medic <-> Schedule_Flow_KRS (Relational Data & Scheduling) -->
+    <path id="arcData" d="M 175 264 Q 218 330 305 356" fill="none" stroke="#F97316" stroke-width="1.2" stroke-opacity="0.5"/>
+
+    <!-- Arc 5: Proof-Of-Grudge <-> KwakTodo (Reactive Client Architecture) -->
+    <path id="arcClient" d="M 645 152 Q 642 262 595 356" fill="none" stroke="#14B8A6" stroke-width="1.2" stroke-opacity="0.5"/>
+    <circle r="2.5" fill="#2DD4BF">
+      <animateMotion dur="5.2s" repeatCount="indefinite" path="M 595 356 Q 642 262 645 152"/>
+    </circle>
+
+    <!-- Arc 6: near-polygraph <-> KwakTodo -->
+    <path d="M 725 264 Q 682 328 595 356" fill="none" stroke="#1E3A8A" stroke-width="1.1" stroke-opacity="0.6"/>
+
+    <!-- Arc 7: Portfolio <-> Indo Techno Medic -->
+    <path d="M 255 152 Q 192 196 175 264" fill="none" stroke="#1E3A8A" stroke-width="1.1" stroke-opacity="0.6"/>
+
+    <!-- Center Core Hub: StevBeq Identicon / Monogram -->
+    <g transform="translate(450, 250)">
+      <circle cx="0" cy="0" r="54" fill="none" stroke="#10B981" stroke-width="1" stroke-opacity="0.35">
+        <animate attributeName="r" values="50;57;50" dur="4s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values="0.45;0.15;0.45" dur="4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="0" cy="0" r="42" fill="none" stroke="#3B82F6" stroke-width="1" stroke-dasharray="4 4" opacity="0.65">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="36s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="0" cy="0" r="31" fill="#0F172A" stroke="#60A5FA" stroke-width="2"/>
+      <!-- Pixel-Identicon / Cosmic Badge Inside Center -->
+      <g fill="#818CF8">
+        <rect x="-12" y="-12" width="6" height="12" rx="1"/>
+        <rect x="6" y="-12" width="6" height="12" rx="1"/>
+        <rect x="-18" y="-6" width="6" height="6" rx="1"/>
+        <rect x="12" y="-6" width="6" height="6" rx="1"/>
+        <rect x="-12" y="4" width="24" height="6" rx="1" fill="#60A5FA"/>
+        <rect x="-6" y="10" width="12" height="5" rx="1" fill="#38BDF8"/>
+      </g>
+      <text x="0" y="48" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" font-weight="700" fill="#93C5FD" letter-spacing="1">STEVBEQ CORE</text>
+    </g>
+
+    <!-- Node 1: Portfolio (255, 152) -->
+    <g transform="translate(255, 152)">
+      <circle cx="0" cy="0" r="15" fill="#2563EB" opacity="0.22"/>
+      <circle cx="0" cy="0" r="9" fill="#3B82F6" stroke="#93C5FD" stroke-width="1.5"/>
+      <text x="-16" y="-14" text-anchor="end" font-family="'Inter', sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">Portfolio (stipen-porto)</text>
+      <text x="-16" y="2" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#60A5FA">Next.js · 3D Orbit · Vercel</text>
+    </g>
+
+    <!-- Node 2: Proof-Of-Grudge (645, 152) -->
+    <g transform="translate(645, 152)">
+      <circle cx="0" cy="0" r="15" fill="#2563EB" opacity="0.22"/>
+      <circle cx="0" cy="0" r="9" fill="#3B82F6" stroke="#93C5FD" stroke-width="1.5"/>
+      <text x="16" y="-14" font-family="'Inter', sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">Proof-Of-Grudge</text>
+      <text x="16" y="2" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#60A5FA">Next.js · NEAR MPC · ETH</text>
+    </g>
+
+    <!-- Node 3: near-polygraph (725, 264) -->
+    <g transform="translate(725, 264)">
+      <circle cx="0" cy="0" r="13" fill="#0284C7" opacity="0.22"/>
+      <circle cx="0" cy="0" r="7.5" fill="#38BDF8" stroke="#BAE6FD" stroke-width="1.4"/>
+      <text x="15" y="-4" font-family="'Inter', sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">near-polygraph</text>
+      <text x="15" y="12" font-family="'JetBrains Mono', Consolas, monospace" font-size="9.5" fill="#7DD3FC">TypeScript · Tooling</text>
+    </g>
+
+    <!-- Node 4: KwakTodo (595, 356) -->
+    <g transform="translate(595, 356)">
+      <circle cx="0" cy="0" r="15" fill="#0D9488" opacity="0.24"/>
+      <circle cx="0" cy="0" r="8.5" fill="#14B8A6" stroke="#99F6E4" stroke-width="1.5"/>
+      <text x="16" y="-2" font-family="'Inter', sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">KwakTodo</text>
+      <text x="16" y="14" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#2DD4BF">Flutter · Dart · Firebase</text>
+    </g>
+
+    <!-- Node 5: Schedule_Flow_KRS (305, 356) -->
+    <g transform="translate(305, 356)">
+      <circle cx="0" cy="0" r="14" fill="#CA8A04" opacity="0.24"/>
+      <circle cx="0" cy="0" r="8.5" fill="#FACC15" stroke="#FEF08A" stroke-width="1.5"/>
+      <text x="-16" y="-2" text-anchor="end" font-family="'Inter', sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">Schedule_Flow_KRS</text>
+      <text x="-16" y="14" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#FDE047">React · Vue · Python</text>
+    </g>
+
+    <!-- Node 6: Indo Techno Medic (175, 264) -->
+    <g transform="translate(175, 264)">
+      <circle cx="0" cy="0" r="14" fill="#EA580C" opacity="0.24"/>
+      <circle cx="0" cy="0" r="8" fill="#F97316" stroke="#FED7AA" stroke-width="1.5"/>
+      <text x="-15" y="-4" text-anchor="end" font-family="'Inter', sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">Indo Techno Medic</text>
+      <text x="-15" y="12" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="9.5" fill="#FB923C">Laravel · PostgreSQL</text>
+    </g>
+
+    <!-- Cartographer Compass Rose (Bottom-Right) -->
+    <g transform="translate(848, 372)">
+      <circle cx="0" cy="0" r="20" fill="#0B1324" stroke="#334155" stroke-width="1"/>
+      <text x="0" y="-24" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="8.5" font-weight="700" fill="#64748B">N</text>
+      <polygon points="0,-13 4,0 0,-3 -4,0" fill="#F97316"/>
+      <polygon points="0,13 4,0 0,3 -4,0" fill="#475569"/>
+    </g>
+  </g>
+
+  <rect x="0.75" y="0.75" width="898.5" height="418.5" rx="15.25" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+</svg>
