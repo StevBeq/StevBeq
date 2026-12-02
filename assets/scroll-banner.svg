@@ -13,7 +13,7 @@
     <rect x="6" y="6" width="708" height="52" rx="6" fill="none" stroke="#c084fc" stroke-opacity="0.35" stroke-width="1"/>
     <g font-family="'Fira Code', 'Courier New', monospace" font-size="20" fill="#e9d5ff">
       <text x="0" y="39.0">
-        <tspan>STEVEN ARNALDO SETIAWAN   //   FULLSTACK WEB MOBILE DEVELOPER   //   STEVEN ARNALDO SETIAWAN   //   FULLSTACK WEB MOBILE DEVELOPER   //   </tspan>
+        <tspan>STEVEN ARNALDO SETIAWAN   ·   FULLSTACK WEB MOBILE DEVELOPER   ·   STEVEN ARNALDO SETIAWAN   ·   FULLSTACK WEB MOBILE DEVELOPER   ·   </tspan>
         <animate attributeName="x" from="0" to="-1066" dur="19s" repeatCount="indefinite"/>
       </text>
     </g>
